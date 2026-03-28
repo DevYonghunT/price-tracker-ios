@@ -1,0 +1,96 @@
+{
+  "" : {
+    "const-values" : "/Users/yonghunkim/Development/price-tracker-ios/build/PriceTracker.build/Release-iphoneos/PriceTracker.build/Objects-normal/arm64/PriceTracker-primary.swiftconstvalues",
+    "dependencies" : "/Users/yonghunkim/Development/price-tracker-ios/build/PriceTracker.build/Release-iphoneos/PriceTracker.build/Objects-normal/arm64/PriceTracker-primary.d",
+    "diagnostics" : "/Users/yonghunkim/Development/price-tracker-ios/build/PriceTracker.build/Release-iphoneos/PriceTracker.build/Objects-normal/arm64/PriceTracker-primary.dia",
+    "emit-module-dependencies" : "/Users/yonghunkim/Development/price-tracker-ios/build/PriceTracker.build/Release-iphoneos/PriceTracker.build/Objects-normal/arm64/PriceTracker-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/yonghunkim/Development/price-tracker-ios/build/PriceTracker.build/Release-iphoneos/PriceTracker.build/Objects-normal/arm64/PriceTracker-primary-emit-module.dia",
+    "pch" : "/Users/yonghunkim/Development/price-tracker-ios/build/PriceTracker.build/Release-iphoneos/PriceTracker.build/Objects-normal/arm64/PriceTracker-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/yonghunkim/Development/price-tracker-ios/build/PriceTracker.build/Release-iphoneos/PriceTracker.build/Objects-normal/arm64/PriceTracker-primary.swiftdeps"
+  },
+  "/Users/yonghunkim/Development/price-tracker-ios/PriceTracker/Models/AppSettings.swift" : {
+    "index-unit-output-path" : "/PriceTracker.build/Release-iphoneos/PriceTracker.build/Objects-normal/arm64/AppSettings.o",
+    "llvm-bc" : "/Users/yonghunkim/Development/price-tracker-ios/build/PriceTracker.build/Release-iphoneos/PriceTracker.build/Objects-normal/arm64/AppSettings.bc",
+    "object" : "/Users/yonghunkim/Development/price-tracker-ios/build/PriceTracker.build/Release-iphoneos/PriceTracker.build/Objects-normal/arm64/AppSettings.o"
+  },
+  "/Users/yonghunkim/Development/price-tracker-ios/PriceTracker/Models/Product.swift" : {
+    "index-unit-output-path" : "/PriceTracker.build/Release-iphoneos/PriceTracker.build/Objects-normal/arm64/Product.o",
+    "llvm-bc" : "/Users/yonghunkim/Development/price-tracker-ios/build/PriceTracker.build/Release-iphoneos/PriceTracker.build/Objects-normal/arm64/Product.bc",
+    "object" : "/Users/yonghunkim/Development/price-tracker-ios/build/PriceTracker.build/Release-iphoneos/PriceTracker.build/Objects-normal/arm64/Product.o"
+  },
+  "/Users/yonghunkim/Development/price-tracker-ios/PriceTracker/PriceTrackerApp.swift" : {
+    "index-unit-output-path" : "/PriceTracker.build/Release-iphoneos/PriceTracker.build/Objects-normal/arm64/PriceTrackerApp.o",
+    "llvm-bc" : "/Users/yonghunkim/Development/price-tracker-ios/build/PriceTracker.build/Release-iphoneos/PriceTracker.build/Objects-normal/arm64/PriceTrackerApp.bc",
+    "object" : "/Users/yonghunkim/Development/price-tracker-ios/build/PriceTracker.build/Release-iphoneos/PriceTracker.build/Objects-normal/arm64/PriceTrackerApp.o"
+  },
+  "/Users/yonghunkim/Development/price-tracker-ios/PriceTracker/Services/NotificationService.swift" : {
+    "index-unit-output-path" : "/PriceTracker.build/Release-iphoneos/PriceTracker.build/Objects-normal/arm64/NotificationService.o",
+    "llvm-bc" : "/Users/yonghunkim/Development/price-tracker-ios/build/PriceTracker.build/Release-iphoneos/PriceTracker.build/Objects-normal/arm64/NotificationService.bc",
+    "object" : "/Users/yonghunkim/Development/price-tracker-ios/build/PriceTracker.build/Release-iphoneos/PriceTracker.build/Objects-normal/arm64/NotificationService.o"
+  },
+  "/Users/yonghunkim/Development/price-tracker-ios/PriceTracker/Services/ProductStore.swift" : {
+    "index-unit-output-path" : "/PriceTracker.build/Release-iphoneos/PriceTracker.build/Objects-normal/arm64/ProductStore.o",
+    "llvm-bc" : "/Users/yonghunkim/Development/price-tracker-ios/build/PriceTracker.build/Release-iphoneos/PriceTracker.build/Objects-normal/arm64/ProductStore.bc",
+    "object" : "/Users/yonghunkim/Development/price-tracker-ios/build/PriceTracker.build/Release-iphoneos/PriceTracker.build/Objects-normal/arm64/ProductStore.o"
+  },
+  "/Users/yonghunkim/Development/price-tracker-ios/PriceTracker/Utils/PriceFormatter.swift" : {
+    "index-unit-output-path" : "/PriceTracker.build/Release-iphoneos/PriceTracker.build/Objects-normal/arm64/PriceFormatter.o",
+    "llvm-bc" : "/Users/yonghunkim/Development/price-tracker-ios/build/PriceTracker.build/Release-iphoneos/PriceTracker.build/Objects-normal/arm64/PriceFormatter.bc",
+    "object" : "/Users/yonghunkim/Development/price-tracker-ios/build/PriceTracker.build/Release-iphoneos/PriceTracker.build/Objects-normal/arm64/PriceFormatter.o"
+  },
+  "/Users/yonghunkim/Development/price-tracker-ios/PriceTracker/ViewModels/AddProductViewModel.swift" : {
+    "index-unit-output-path" : "/PriceTracker.build/Release-iphoneos/PriceTracker.build/Objects-normal/arm64/AddProductViewModel.o",
+    "llvm-bc" : "/Users/yonghunkim/Development/price-tracker-ios/build/PriceTracker.build/Release-iphoneos/PriceTracker.build/Objects-normal/arm64/AddProductViewModel.bc",
+    "object" : "/Users/yonghunkim/Development/price-tracker-ios/build/PriceTracker.build/Release-iphoneos/PriceTracker.build/Objects-normal/arm64/AddProductViewModel.o"
+  },
+  "/Users/yonghunkim/Development/price-tracker-ios/PriceTracker/ViewModels/AlertsViewModel.swift" : {
+    "index-unit-output-path" : "/PriceTracker.build/Release-iphoneos/PriceTracker.build/Objects-normal/arm64/AlertsViewModel.o",
+    "llvm-bc" : "/Users/yonghunkim/Development/price-tracker-ios/build/PriceTracker.build/Release-iphoneos/PriceTracker.build/Objects-normal/arm64/AlertsViewModel.bc",
+    "object" : "/Users/yonghunkim/Development/price-tracker-ios/build/PriceTracker.build/Release-iphoneos/PriceTracker.build/Objects-normal/arm64/AlertsViewModel.o"
+  },
+  "/Users/yonghunkim/Development/price-tracker-ios/PriceTracker/ViewModels/DashboardViewModel.swift" : {
+    "index-unit-output-path" : "/PriceTracker.build/Release-iphoneos/PriceTracker.build/Objects-normal/arm64/DashboardViewModel.o",
+    "llvm-bc" : "/Users/yonghunkim/Development/price-tracker-ios/build/PriceTracker.build/Release-iphoneos/PriceTracker.build/Objects-normal/arm64/DashboardViewModel.bc",
+    "object" : "/Users/yonghunkim/Development/price-tracker-ios/build/PriceTracker.build/Release-iphoneos/PriceTracker.build/Objects-normal/arm64/DashboardViewModel.o"
+  },
+  "/Users/yonghunkim/Development/price-tracker-ios/PriceTracker/ViewModels/ProductDetailViewModel.swift" : {
+    "index-unit-output-path" : "/PriceTracker.build/Release-iphoneos/PriceTracker.build/Objects-normal/arm64/ProductDetailViewModel.o",
+    "llvm-bc" : "/Users/yonghunkim/Development/price-tracker-ios/build/PriceTracker.build/Release-iphoneos/PriceTracker.build/Objects-normal/arm64/ProductDetailViewModel.bc",
+    "object" : "/Users/yonghunkim/Development/price-tracker-ios/build/PriceTracker.build/Release-iphoneos/PriceTracker.build/Objects-normal/arm64/ProductDetailViewModel.o"
+  },
+  "/Users/yonghunkim/Development/price-tracker-ios/PriceTracker/Views/AddProductView.swift" : {
+    "index-unit-output-path" : "/PriceTracker.build/Release-iphoneos/PriceTracker.build/Objects-normal/arm64/AddProductView.o",
+    "llvm-bc" : "/Users/yonghunkim/Development/price-tracker-ios/build/PriceTracker.build/Release-iphoneos/PriceTracker.build/Objects-normal/arm64/AddProductView.bc",
+    "object" : "/Users/yonghunkim/Development/price-tracker-ios/build/PriceTracker.build/Release-iphoneos/PriceTracker.build/Objects-normal/arm64/AddProductView.o"
+  },
+  "/Users/yonghunkim/Development/price-tracker-ios/PriceTracker/Views/AlertsView.swift" : {
+    "index-unit-output-path" : "/PriceTracker.build/Release-iphoneos/PriceTracker.build/Objects-normal/arm64/AlertsView.o",
+    "llvm-bc" : "/Users/yonghunkim/Development/price-tracker-ios/build/PriceTracker.build/Release-iphoneos/PriceTracker.build/Objects-normal/arm64/AlertsView.bc",
+    "object" : "/Users/yonghunkim/Development/price-tracker-ios/build/PriceTracker.build/Release-iphoneos/PriceTracker.build/Objects-normal/arm64/AlertsView.o"
+  },
+  "/Users/yonghunkim/Development/price-tracker-ios/PriceTracker/Views/ContentView.swift" : {
+    "index-unit-output-path" : "/PriceTracker.build/Release-iphoneos/PriceTracker.build/Objects-normal/arm64/ContentView.o",
+    "llvm-bc" : "/Users/yonghunkim/Development/price-tracker-ios/build/PriceTracker.build/Release-iphoneos/PriceTracker.build/Objects-normal/arm64/ContentView.bc",
+    "object" : "/Users/yonghunkim/Development/price-tracker-ios/build/PriceTracker.build/Release-iphoneos/PriceTracker.build/Objects-normal/arm64/ContentView.o"
+  },
+  "/Users/yonghunkim/Development/price-tracker-ios/PriceTracker/Views/DashboardView.swift" : {
+    "index-unit-output-path" : "/PriceTracker.build/Release-iphoneos/PriceTracker.build/Objects-normal/arm64/DashboardView.o",
+    "llvm-bc" : "/Users/yonghunkim/Development/price-tracker-ios/build/PriceTracker.build/Release-iphoneos/PriceTracker.build/Objects-normal/arm64/DashboardView.bc",
+    "object" : "/Users/yonghunkim/Development/price-tracker-ios/build/PriceTracker.build/Release-iphoneos/PriceTracker.build/Objects-normal/arm64/DashboardView.o"
+  },
+  "/Users/yonghunkim/Development/price-tracker-ios/PriceTracker/Views/ProductDetailView.swift" : {
+    "index-unit-output-path" : "/PriceTracker.build/Release-iphoneos/PriceTracker.build/Objects-normal/arm64/ProductDetailView.o",
+    "llvm-bc" : "/Users/yonghunkim/Development/price-tracker-ios/build/PriceTracker.build/Release-iphoneos/PriceTracker.build/Objects-normal/arm64/ProductDetailView.bc",
+    "object" : "/Users/yonghunkim/Development/price-tracker-ios/build/PriceTracker.build/Release-iphoneos/PriceTracker.build/Objects-normal/arm64/ProductDetailView.o"
+  },
+  "/Users/yonghunkim/Development/price-tracker-ios/PriceTracker/Views/SettingsView.swift" : {
+    "index-unit-output-path" : "/PriceTracker.build/Release-iphoneos/PriceTracker.build/Objects-normal/arm64/SettingsView.o",
+    "llvm-bc" : "/Users/yonghunkim/Development/price-tracker-ios/build/PriceTracker.build/Release-iphoneos/PriceTracker.build/Objects-normal/arm64/SettingsView.bc",
+    "object" : "/Users/yonghunkim/Development/price-tracker-ios/build/PriceTracker.build/Release-iphoneos/PriceTracker.build/Objects-normal/arm64/SettingsView.o"
+  },
+  "/Users/yonghunkim/Development/price-tracker-ios/build/PriceTracker.build/Release-iphoneos/PriceTracker.build/DerivedSources/GeneratedAssetSymbols.swift" : {
+    "index-unit-output-path" : "/PriceTracker.build/Release-iphoneos/PriceTracker.build/Objects-normal/arm64/GeneratedAssetSymbols.o",
+    "llvm-bc" : "/Users/yonghunkim/Development/price-tracker-ios/build/PriceTracker.build/Release-iphoneos/PriceTracker.build/Objects-normal/arm64/GeneratedAssetSymbols.bc",
+    "object" : "/Users/yonghunkim/Development/price-tracker-ios/build/PriceTracker.build/Release-iphoneos/PriceTracker.build/Objects-normal/arm64/GeneratedAssetSymbols.o"
+  }
+}

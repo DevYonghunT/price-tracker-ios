@@ -1,0 +1,602 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A10001AA /* PriceTrackerApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10001AB /* PriceTrackerApp.swift */; };
+		A10002AA /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10002AB /* ContentView.swift */; };
+		A10003AA /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A10003AB /* Assets.xcassets */; };
+		A10004AA /* Product.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10004AB /* Product.swift */; };
+		A10005AA /* AppSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10005AB /* AppSettings.swift */; };
+		A10006AA /* ProductStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10006AB /* ProductStore.swift */; };
+		A10007AA /* NotificationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10007AB /* NotificationService.swift */; };
+		A10008AA /* DashboardViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10008AB /* DashboardViewModel.swift */; };
+		A10009AA /* AddProductViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10009AB /* AddProductViewModel.swift */; };
+		A10010AA /* ProductDetailViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10010AB /* ProductDetailViewModel.swift */; };
+		A10011AA /* AlertsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10011AB /* AlertsViewModel.swift */; };
+		A10012AA /* DashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10012AB /* DashboardView.swift */; };
+		A10013AA /* AddProductView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10013AB /* AddProductView.swift */; };
+		A10014AA /* ProductDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10014AB /* ProductDetailView.swift */; };
+		A10015AA /* AlertsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10015AB /* AlertsView.swift */; };
+		A10016AA /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10016AB /* SettingsView.swift */; };
+		A10017AA /* PriceFormatter.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10017AB /* PriceFormatter.swift */; };
+		B20001AA /* ProductModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20001AB /* ProductModelTests.swift */; };
+		B20002AA /* ProductStoreTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20002AB /* ProductStoreTests.swift */; };
+		B20003AA /* PriceFormatterTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20003AB /* PriceFormatterTests.swift */; };
+		B20004AA /* AddProductViewModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20004AB /* AddProductViewModelTests.swift */; };
+		B20005AA /* DashboardViewModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20005AB /* DashboardViewModelTests.swift */; };
+		B20006AA /* ProductDetailViewModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20006AB /* ProductDetailViewModelTests.swift */; };
+		B20007AA /* AlertsViewModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20007AB /* AlertsViewModelTests.swift */; };
+		B20008AA /* AppSettingsTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20008AB /* AppSettingsTests.swift */; };
+		B20009AA /* IntegrationTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20009AB /* IntegrationTests.swift */; };
+		C30001AA /* StoreService.swift in Sources */ = {isa = PBXBuildFile; fileRef = C30001AB /* StoreService.swift */; };
+		C30002AA /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = C30002AB /* PrivacyInfo.xcprivacy */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		B20000PP /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A10000LL /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A10000HH;
+			remoteInfo = PriceTracker;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		A10000CC /* PriceTracker.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = PriceTracker.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A10001AB /* PriceTrackerApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PriceTrackerApp.swift; sourceTree = "<group>"; };
+		A10002AB /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		A10003AB /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		A10004AB /* Product.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Product.swift; sourceTree = "<group>"; };
+		A10005AB /* AppSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppSettings.swift; sourceTree = "<group>"; };
+		A10006AB /* ProductStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProductStore.swift; sourceTree = "<group>"; };
+		A10007AB /* NotificationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationService.swift; sourceTree = "<group>"; };
+		A10008AB /* DashboardViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardViewModel.swift; sourceTree = "<group>"; };
+		A10009AB /* AddProductViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddProductViewModel.swift; sourceTree = "<group>"; };
+		A10010AB /* ProductDetailViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProductDetailViewModel.swift; sourceTree = "<group>"; };
+		A10011AB /* AlertsViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlertsViewModel.swift; sourceTree = "<group>"; };
+		A10012AB /* DashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardView.swift; sourceTree = "<group>"; };
+		A10013AB /* AddProductView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddProductView.swift; sourceTree = "<group>"; };
+		A10014AB /* ProductDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProductDetailView.swift; sourceTree = "<group>"; };
+		A10015AB /* AlertsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlertsView.swift; sourceTree = "<group>"; };
+		A10016AB /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		A10017AB /* PriceFormatter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PriceFormatter.swift; sourceTree = "<group>"; };
+		B20001AB /* ProductModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProductModelTests.swift; sourceTree = "<group>"; };
+		B20002AB /* ProductStoreTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProductStoreTests.swift; sourceTree = "<group>"; };
+		B20003AB /* PriceFormatterTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PriceFormatterTests.swift; sourceTree = "<group>"; };
+		B20004AB /* AddProductViewModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddProductViewModelTests.swift; sourceTree = "<group>"; };
+		B20005AB /* DashboardViewModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardViewModelTests.swift; sourceTree = "<group>"; };
+		B20006AB /* ProductDetailViewModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProductDetailViewModelTests.swift; sourceTree = "<group>"; };
+		B20007AB /* AlertsViewModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlertsViewModelTests.swift; sourceTree = "<group>"; };
+		B20008AB /* AppSettingsTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppSettingsTests.swift; sourceTree = "<group>"; };
+		B20009AB /* IntegrationTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IntegrationTests.swift; sourceTree = "<group>"; };
+		C30001AB /* StoreService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StoreService.swift; sourceTree = "<group>"; };
+		C30002AB /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		B20000CC /* PriceTrackerTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = PriceTrackerTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A10000DD /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B20000DD /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A10000EE /* Root */ = {
+			isa = PBXGroup;
+			children = (
+				A10000FF /* PriceTracker */,
+				B20000FF /* PriceTrackerTests */,
+				A10000GG /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A10000FF /* PriceTracker */ = {
+			isa = PBXGroup;
+			children = (
+				A10001AB /* PriceTrackerApp.swift */,
+				A10020AA /* Models */,
+				A10020BB /* Services */,
+				A10020CC /* ViewModels */,
+				A10020DD /* Views */,
+				A10020EE /* Utils */,
+				A10003AB /* Assets.xcassets */,
+				C30002AB /* PrivacyInfo.xcprivacy */,
+			);
+			path = PriceTracker;
+			sourceTree = "<group>";
+		};
+		A10000GG /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A10000CC /* PriceTracker.app */,
+				B20000CC /* PriceTrackerTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		A10020AA /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				A10004AB /* Product.swift */,
+				A10005AB /* AppSettings.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		A10020BB /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				A10006AB /* ProductStore.swift */,
+				A10007AB /* NotificationService.swift */,
+				C30001AB /* StoreService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		A10020CC /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				A10008AB /* DashboardViewModel.swift */,
+				A10009AB /* AddProductViewModel.swift */,
+				A10010AB /* ProductDetailViewModel.swift */,
+				A10011AB /* AlertsViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		A10020DD /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				A10002AB /* ContentView.swift */,
+				A10012AB /* DashboardView.swift */,
+				A10013AB /* AddProductView.swift */,
+				A10014AB /* ProductDetailView.swift */,
+				A10015AB /* AlertsView.swift */,
+				A10016AB /* SettingsView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		A10020EE /* Utils */ = {
+			isa = PBXGroup;
+			children = (
+				A10017AB /* PriceFormatter.swift */,
+			);
+			path = Utils;
+			sourceTree = "<group>";
+		};
+		B20000FF /* PriceTrackerTests */ = {
+			isa = PBXGroup;
+			children = (
+				B20001AB /* ProductModelTests.swift */,
+				B20002AB /* ProductStoreTests.swift */,
+				B20003AB /* PriceFormatterTests.swift */,
+				B20004AB /* AddProductViewModelTests.swift */,
+				B20005AB /* DashboardViewModelTests.swift */,
+				B20006AB /* ProductDetailViewModelTests.swift */,
+				B20007AB /* AlertsViewModelTests.swift */,
+				B20008AB /* AppSettingsTests.swift */,
+				B20009AB /* IntegrationTests.swift */,
+			);
+			path = PriceTrackerTests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A10000HH /* PriceTracker */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A10000II /* Build configuration list for PBXNativeTarget "PriceTracker" */;
+			buildPhases = (
+				A10000JJ /* Sources */,
+				A10000DD /* Frameworks */,
+				A10000KK /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = PriceTracker;
+			productName = PriceTracker;
+			productReference = A10000CC /* PriceTracker.app */;
+			productType = "com.apple.product-type.application";
+		};
+		B20000HH /* PriceTrackerTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B20000II /* Build configuration list for PBXNativeTarget "PriceTrackerTests" */;
+			buildPhases = (
+				B20000JJ /* Sources */,
+				B20000DD /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				B20000TT /* PBXTargetDependency */,
+			);
+			name = PriceTrackerTests;
+			productName = PriceTrackerTests;
+			productReference = B20000CC /* PriceTrackerTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A10000LL /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1540;
+				LastUpgradeCheck = 1540;
+				TargetAttributes = {
+					A10000HH = {
+						CreatedOnToolsVersion = 15.4;
+					};
+					B20000HH = {
+						CreatedOnToolsVersion = 15.4;
+						TestTargetID = A10000HH;
+					};
+				};
+			};
+			buildConfigurationList = A10000MM /* Build configuration list for PBXProject "PriceTracker" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = ko;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+				ko,
+			);
+			mainGroup = A10000EE /* Root */;
+			productRefGroup = A10000GG /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A10000HH /* PriceTracker */,
+				B20000HH /* PriceTrackerTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A10000KK /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10003AA /* Assets.xcassets in Resources */,
+				C30002AA /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A10000JJ /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10001AA /* PriceTrackerApp.swift in Sources */,
+				A10002AA /* ContentView.swift in Sources */,
+				A10004AA /* Product.swift in Sources */,
+				A10005AA /* AppSettings.swift in Sources */,
+				A10006AA /* ProductStore.swift in Sources */,
+				A10007AA /* NotificationService.swift in Sources */,
+				A10008AA /* DashboardViewModel.swift in Sources */,
+				A10009AA /* AddProductViewModel.swift in Sources */,
+				A10010AA /* ProductDetailViewModel.swift in Sources */,
+				A10011AA /* AlertsViewModel.swift in Sources */,
+				A10012AA /* DashboardView.swift in Sources */,
+				A10013AA /* AddProductView.swift in Sources */,
+				A10014AA /* ProductDetailView.swift in Sources */,
+				A10015AA /* AlertsView.swift in Sources */,
+				A10016AA /* SettingsView.swift in Sources */,
+				A10017AA /* PriceFormatter.swift in Sources */,
+				C30001AA /* StoreService.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B20000JJ /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B20001AA /* ProductModelTests.swift in Sources */,
+				B20002AA /* ProductStoreTests.swift in Sources */,
+				B20003AA /* PriceFormatterTests.swift in Sources */,
+				B20004AA /* AddProductViewModelTests.swift in Sources */,
+				B20005AA /* DashboardViewModelTests.swift in Sources */,
+				B20006AA /* ProductDetailViewModelTests.swift in Sources */,
+				B20007AA /* AlertsViewModelTests.swift in Sources */,
+				B20008AA /* AppSettingsTests.swift in Sources */,
+				B20009AA /* IntegrationTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		B20000TT /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = A10000HH /* PriceTracker */;
+			targetProxy = B20000PP /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		A10030AA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		A10030BB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		A10030CC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Price Tracker";
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.finance";
+				INFOPLIST_KEY_NSUserNotificationsUsageDescription = "가격 하락 및 목표가 도달 시 알림을 보내드립니다";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.teamentangle.pricetracker;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		A10030DD /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Price Tracker";
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.finance";
+				INFOPLIST_KEY_NSUserNotificationsUsageDescription = "가격 하락 및 목표가 도달 시 알림을 보내드립니다";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.teamentangle.pricetracker;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		B20030CC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.teamentangle.pricetracker.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/PriceTracker.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/PriceTracker";
+			};
+			name = Debug;
+		};
+		B20030DD /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.teamentangle.pricetracker.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/PriceTracker.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/PriceTracker";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A10000MM /* Build configuration list for PBXProject "PriceTracker" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A10030AA /* Debug */,
+				A10030BB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A10000II /* Build configuration list for PBXNativeTarget "PriceTracker" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A10030CC /* Debug */,
+				A10030DD /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B20000II /* Build configuration list for PBXNativeTarget "PriceTrackerTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B20030CC /* Debug */,
+				B20030DD /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+	};
+	rootObject = A10000LL /* Project object */;
+}
