@@ -35,10 +35,18 @@
 		B20009AA /* IntegrationTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20009AB /* IntegrationTests.swift */; };
 		C30001AA /* StoreService.swift in Sources */ = {isa = PBXBuildFile; fileRef = C30001AB /* StoreService.swift */; };
 		C30002AA /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = C30002AB /* PrivacyInfo.xcprivacy */; };
+		UIPT001 /* ScreenshotTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = UIPT002; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
 		B20000PP /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A10000LL /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A10000HH;
+			remoteInfo = PriceTracker;
+		};
+		UIPT014 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
 			containerPortal = A10000LL /* Project object */;
 			proxyType = 1;
@@ -78,6 +86,8 @@
 		C30001AB /* StoreService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StoreService.swift; sourceTree = "<group>"; };
 		C30002AB /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
 		B20000CC /* PriceTrackerTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = PriceTrackerTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		UIPT002 /* ScreenshotTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScreenshotTests.swift; sourceTree = "<group>"; };
+		UIPT003 /* PriceTrackerUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = PriceTrackerUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -95,6 +105,13 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		UIPT012 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
@@ -104,6 +121,7 @@
 				A10000FF /* PriceTracker */,
 				B20000FF /* PriceTrackerTests */,
 				A10000GG /* Products */,
+				UIPT004 /* PriceTrackerUITests */,
 			);
 			sourceTree = "<group>";
 		};
@@ -118,6 +136,7 @@
 				A10020EE /* Utils */,
 				A10003AB /* Assets.xcassets */,
 				C30002AB /* PrivacyInfo.xcprivacy */,
+				UIPT003 /* PriceTrackerUITests.xctest */,
 			);
 			path = PriceTracker;
 			sourceTree = "<group>";
@@ -127,6 +146,7 @@
 			children = (
 				A10000CC /* PriceTracker.app */,
 				B20000CC /* PriceTrackerTests.xctest */,
+				UIPT003 /* PriceTrackerUITests.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -198,6 +218,14 @@
 			path = PriceTrackerTests;
 			sourceTree = "<group>";
 		};
+		UIPT004 /* PriceTrackerUITests */ = {
+			isa = PBXGroup;
+			children = (
+				UIPT002 /* ScreenshotTests.swift */,
+			);
+			path = PriceTrackerUITests;
+			sourceTree = "<group>";
+		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
@@ -235,6 +263,23 @@
 			productReference = B20000CC /* PriceTrackerTests.xctest */;
 			productType = "com.apple.product-type.bundle.unit-test";
 		};
+		UIPT010 /* PriceTrackerUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = UIPT020;
+			buildPhases = (
+				UIPT011 /* Sources */,
+				UIPT012 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				UIPT013 /* PBXTargetDependency */,
+			);
+			name = PriceTrackerUITests;
+			productName = PriceTrackerUITests;
+			productReference = UIPT003 /* PriceTrackerUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
@@ -270,6 +315,7 @@
 			targets = (
 				A10000HH /* PriceTracker */,
 				B20000HH /* PriceTrackerTests */,
+				UIPT010 /* PriceTrackerUITests */,
 			);
 		};
 /* End PBXProject section */
@@ -327,6 +373,14 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		UIPT011 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				UIPT001 /* ScreenshotTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
@@ -334,6 +388,11 @@
 			isa = PBXTargetDependency;
 			target = A10000HH /* PriceTracker */;
 			targetProxy = B20000PP /* PBXContainerItemProxy */;
+		};
+		UIPT013 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = A10000HH /* PriceTracker */;
+			targetProxy = UIPT014 /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
 
@@ -565,6 +624,42 @@
 			};
 			name = Release;
 		};
+		UIPT021 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.teamentangle.pricetracker.uitests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = PriceTracker;
+			};
+			name = Debug;
+		};
+		UIPT022 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.teamentangle.pricetracker.uitests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = PriceTracker;
+			};
+			name = Release;
+		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
@@ -591,6 +686,15 @@
 			buildConfigurations = (
 				B20030CC /* Debug */,
 				B20030DD /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		UIPT020 /* Build configuration list for PBXNativeTarget "PriceTrackerUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				UIPT021 /* Debug */,
+				UIPT022 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
